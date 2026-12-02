@@ -1,4 +1,4 @@
-# Packet Analysis and Visualisation Tool
+# Network-Packet-Analysis-Tool
 
 A full-stack network diagnostic and packet analysis application that combines packet capture inspection, live network investigation, interactive network path visualisation and Bayesian fault diagnosis.
 
